@@ -3,54 +3,6 @@
   <channel id="teleone.it">
     <display-name>Tele One</display-name>
   </channel>
-  <programme start="20261207070000 +0100" stop="20261207074500 +0100" channel="teleone.it">
-    <title lang="it">Media News TG – Il Notiziario di Tele One</title>
-  </programme>
-  <programme start="20261207074500 +0100" stop="20261207090000 +0100" channel="teleone.it">
-    <title lang="it">16 Live – L’Avvocato Risponde con l’Avv.Andrea Pace</title>
-  </programme>
-  <programme start="20261207090000 +0100" stop="20261207103000 +0100" channel="teleone.it">
-    <title lang="it">Mattina Live – Rassegna Stampa in diretta</title>
-  </programme>
-  <programme start="20261207103000 +0100" stop="20261207120000 +0100" channel="teleone.it">
-    <title lang="it">Parchi Archeologici di Sicilia con Nadia La Malfa</title>
-  </programme>
-  <programme start="20261207120000 +0100" stop="20261207133000 +0100" channel="teleone.it">
-    <title lang="it">Pronto in TV con Sonia Hamza</title>
-  </programme>
-  <programme start="20261207133000 +0100" stop="20261207141000 +0100" channel="teleone.it">
-    <title lang="it">Media News il Telegiornale di Tele One</title>
-  </programme>
-  <programme start="20261207141000 +0100" stop="20261207153000 +0100" channel="teleone.it">
-    <title lang="it">RosaeNero Web e TV – Trasmissione sportiva</title>
-  </programme>
-  <programme start="20261207153000 +0100" stop="20261207160000 +0100" channel="teleone.it">
-    <title lang="it">US Sicilians – Siciliani in America</title>
-  </programme>
-  <programme start="20261207160000 +0100" stop="20261207163000 +0100" channel="teleone.it">
-    <title lang="it">16 Live – Comuni Siciliani</title>
-  </programme>
-  <programme start="20261207163000 +0100" stop="20261207173000 +0100" channel="teleone.it">
-    <title lang="it">Pomeriggio Live</title>
-  </programme>
-  <programme start="20261207173000 +0100" stop="20261207180000 +0100" channel="teleone.it">
-    <title lang="it">Santo Rosario dal Santuario di Lourdes</title>
-  </programme>
-  <programme start="20261207180000 +0100" stop="20261207183000 +0100" channel="teleone.it">
-    <title lang="it">Santo Rosario</title>
-  </programme>
-  <programme start="20261207183000 +0100" stop="20261207193000 +0100" channel="teleone.it">
-    <title lang="it">Santa Messa</title>
-  </programme>
-  <programme start="20261207193000 +0100" stop="20261207201500 +0100" channel="teleone.it">
-    <title lang="it">Media News il Telegiornale di Tele One</title>
-  </programme>
-  <programme start="20261207201500 +0100" stop="20261208000000 +0100" channel="teleone.it">
-    <title lang="it">Film, Spettacoli o Rappresentazioni Teatrali</title>
-  </programme>
-  <programme start="20261208000000 +0100" stop="20261208060000 +0100" channel="teleone.it">
-    <title lang="it">Film, Spettacoli o Rappresentazioni Teatrali</title>
-  </programme>
   <programme start="20261208060000 +0100" stop="20261208070000 +0100" channel="teleone.it">
     <title lang="it">Dentro e Fuori con Nadia La Malfa</title>
   </programme>
@@ -355,6 +307,54 @@
     <title lang="it">Media News il Telegiornale di Tele One</title>
   </programme>
   <programme start="20261213200000 +0100" stop="20261214000000 +0100" channel="teleone.it">
+    <title lang="it">Film, Spettacoli o Rappresentazioni Teatrali</title>
+  </programme>
+  <programme start="20261214000000 +0100" stop="20261214070000 +0100" channel="teleone.it">
+    <title lang="it">Film, Spettacoli o Rappresentazioni Teatrali</title>
+  </programme>
+  <programme start="20261214070000 +0100" stop="20261214074500 +0100" channel="teleone.it">
+    <title lang="it">Media News TG – Il Notiziario di Tele One</title>
+  </programme>
+  <programme start="20261214074500 +0100" stop="20261214090000 +0100" channel="teleone.it">
+    <title lang="it">16 Live – L’Avvocato Risponde con l’Avv.Andrea Pace</title>
+  </programme>
+  <programme start="20261214090000 +0100" stop="20261214103000 +0100" channel="teleone.it">
+    <title lang="it">Mattina Live – Rassegna Stampa in diretta</title>
+  </programme>
+  <programme start="20261214103000 +0100" stop="20261214120000 +0100" channel="teleone.it">
+    <title lang="it">Parchi Archeologici di Sicilia con Nadia La Malfa</title>
+  </programme>
+  <programme start="20261214120000 +0100" stop="20261214133000 +0100" channel="teleone.it">
+    <title lang="it">Pronto in TV con Sonia Hamza</title>
+  </programme>
+  <programme start="20261214133000 +0100" stop="20261214141000 +0100" channel="teleone.it">
+    <title lang="it">Media News il Telegiornale di Tele One</title>
+  </programme>
+  <programme start="20261214141000 +0100" stop="20261214153000 +0100" channel="teleone.it">
+    <title lang="it">RosaeNero Web e TV – Trasmissione sportiva</title>
+  </programme>
+  <programme start="20261214153000 +0100" stop="20261214160000 +0100" channel="teleone.it">
+    <title lang="it">US Sicilians – Siciliani in America</title>
+  </programme>
+  <programme start="20261214160000 +0100" stop="20261214163000 +0100" channel="teleone.it">
+    <title lang="it">16 Live – Comuni Siciliani</title>
+  </programme>
+  <programme start="20261214163000 +0100" stop="20261214173000 +0100" channel="teleone.it">
+    <title lang="it">Pomeriggio Live</title>
+  </programme>
+  <programme start="20261214173000 +0100" stop="20261214180000 +0100" channel="teleone.it">
+    <title lang="it">Santo Rosario dal Santuario di Lourdes</title>
+  </programme>
+  <programme start="20261214180000 +0100" stop="20261214183000 +0100" channel="teleone.it">
+    <title lang="it">Santo Rosario</title>
+  </programme>
+  <programme start="20261214183000 +0100" stop="20261214193000 +0100" channel="teleone.it">
+    <title lang="it">Santa Messa</title>
+  </programme>
+  <programme start="20261214193000 +0100" stop="20261214201500 +0100" channel="teleone.it">
+    <title lang="it">Media News il Telegiornale di Tele One</title>
+  </programme>
+  <programme start="20261214201500 +0100" stop="20261215000000 +0100" channel="teleone.it">
     <title lang="it">Film, Spettacoli o Rappresentazioni Teatrali</title>
   </programme>
 </tv>
